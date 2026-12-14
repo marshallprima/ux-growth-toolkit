@@ -1,0 +1,39 @@
+{
+  "project": "ux-growth-toolkit",
+  "format": "Agent Skills",
+  "upstream_repository": "https://github.com/coreyhaines31/marketingskills",
+  "upstream_skills": [
+    "product-marketing",
+    "customer-research",
+    "competitor-profiling",
+    "competitors",
+    "marketing-psychology",
+    "copywriting",
+    "copy-editing",
+    "emails",
+    "sms",
+    "image",
+    "cro",
+    "onboarding",
+    "popups",
+    "offers",
+    "paywalls",
+    "signup",
+    "churn-prevention",
+    "referrals",
+    "marketing-loops",
+    "ab-testing",
+    "analytics",
+    "launch",
+    "pricing"
+  ],
+  "custom_skills": [
+    "ux-growth-toolkit",
+    "release-note",
+    "ux-writing"
+  ],
+  "localization": [
+    "indonesia"
+  ],
+  "status": "initial scaffold; upstream skill files are installed by scripts/install-upstream.sh"
+}

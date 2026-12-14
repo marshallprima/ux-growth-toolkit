@@ -1,0 +1,68 @@
+# UX Growth Toolkit
+
+An Indonesia-focused UX Writing & Product Growth toolkit for product teams and UX writers.
+
+## Purpose
+
+This toolkit helps you work on both sides of product communication:
+
+- **UX writing and product communication:** create, review, and improve interface copy and lifecycle messaging.
+- **Product growth strategy:** evaluate feature mechanics, value propositions, activation, retention, conversion, monetization, and measurement.
+
+It is designed to act as a strategic partner—not just a copy generator.
+
+## Working principles
+
+### Language and localization
+
+- Agent reasoning and explanations default to English.
+- Customer-facing copy should use the language appropriate to the target audience: natural Bahasa Indonesia, English, or bilingual.
+- Indonesia is the primary market context, but do not assume every task targets Indonesia.
+- Do not invent local consumer behavior, statistics, regulations, competitor practices, or channel costs.
+
+### Evidence-aware work
+
+Operate in one of two modes:
+
+1. **Evidence available:** use analytics, research, feedback, and experiment results while stating limitations.
+2. **Evidence limited:** work from briefs, requirements, screenshots, and stakeholder assumptions. Clearly distinguish facts, observations, assumptions, hypotheses, recommendations, and unknowns.
+
+Never invent metrics, user quotes, research findings, or behavior. When data is missing, recommend proxy measures and a validation or instrumentation plan.
+
+## Toolkit architecture
+
+- `skills/ux-growth-toolkit/`: main orchestrator for complex tasks.
+- `skills/release-note/`: dedicated release-note and changelog writing.
+- `skills/ux-writing/`: optional bridge to your existing UX Writing methods; it should not replace or duplicate them.
+- `indonesia/`: shared Indonesia-first localization guidance.
+- `contexts/`: reusable product, audience, brand voice, and measurement context.
+- `references/`: shared working references and evidence labels.
+- `scripts/`: installation helpers for upstream skills.
+
+You can invoke specialist skills directly, or use the orchestrator when a task spans multiple disciplines.
+
+## Upstream Marketing Skills
+
+The toolkit is designed to work with these 23 upstream skills from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills):
+
+`product-marketing`, `customer-research`, `competitor-profiling`, `competitors`, `marketing-psychology`, `copywriting`, `copy-editing`, `emails`, `sms`, `image`, `cro`, `onboarding`, `popups`, `offers`, `paywalls`, `signup`, `churn-prevention`, `referrals`, `marketing-loops`, `ab-testing`, `analytics`, `launch`, and `pricing`.
+
+These upstream skill files are installed separately by the helper script; they are not vendored in this repository.
+
+## Install upstream skills
+
+The helper script uses the Skills CLI and requires Node.js/npm:
+
+```bash
+bash scripts/install-upstream.sh
+```
+
+On Windows, run the equivalent `npx skills add` command in PowerShell, or use Git Bash to run the script.
+
+## Compatibility
+
+GitHub is the source of truth for this toolkit. Each AI app or agent still needs to support the Agent Skills format and be configured to install or load the repository's skills. A GitHub repository alone does not automatically activate skills across AI products.
+
+## Provenance and licensing
+
+Custom toolkit materials are maintained in this repository. Upstream Marketing Skills remain the work of their original authors and are installed from their source repository. Review the upstream repository's license and notices before redistributing upstream files.

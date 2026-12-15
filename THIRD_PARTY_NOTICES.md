@@ -29,3 +29,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+## Custom churn-prevention skill
+
+The custom skill at `.agents/skills/churn-prevention/` is independently authored for this toolkit after reviewing the structure and subject matter of the upstream churn-prevention materials. The upstream skill folder and its reference files were not copied into this repository. The custom version does not claim that the upstream security warning has been resolved.

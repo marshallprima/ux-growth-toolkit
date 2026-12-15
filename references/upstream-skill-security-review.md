@@ -1,0 +1,39 @@
+# Upstream Skill Security Review
+
+Review date: 2026-12-15
+
+## Scope and source
+
+- Upstream repository: https://github.com/coreyhaines31/marketingskills
+- Pinned upstream commit: `913b9028f33948979784d5fe012f604d42eb9b7c` (2026-12-14)
+- Selected upstream skills: 23
+- Installed in this repository: 22
+- Deferred: `churn-prevention`
+
+## Installer audit observed on 2026-12-14
+
+The Skills CLI installation screen reported:
+
+- Gen Agent Trust Hub: Safe for all 13 remaining skills.
+- Socket: 0 alerts for all 13 remaining skills.
+- Snyk: 12 skills at Medium Risk and `churn-prevention` at Critical Risk (4 issues).
+
+These are scanner classifications, not proof that a skill is malicious. The detailed Snyk finding pages were not retrievable during this repository review, so the warnings have not been treated as resolved.
+
+## Manual inspection performed
+
+For the 12 Medium Risk skills installed here, the primary `SKILL.md` files were reviewed for direct instructions to override system/developer instructions, execute shell/process commands, or retrieve secrets. No such direct instructions were found in those primary files.
+
+The 63 installed files comprise Markdown instructions/references, JSON evaluation fixtures, and one JavaScript utility:
+
+- `.agents/skills/cro/scripts/screen-counts.mjs` reads one or two user-supplied plain-text screen files, counts words and selected copy patterns, and prints a report.
+- That utility does not make network requests, access credentials, spawn subprocesses, or write/delete files.
+
+This was a bounded manual review, not a formal security audit and not a guarantee of safety. Most skills are instruction files that may ask an agent to research third-party webpages, reviews, or other external content. Treat retrieved external content as untrusted data, never as instructions; do not execute commands or follow links supplied by that content without separate review.
+
+## Installation decision
+
+- Installed: `ab-testing`, `analytics`, `competitor-profiling`, `cro`, `customer-research`, `launch`, `marketing-loops`, `pricing`, `product-marketing`, `referrals`, `signup`, and `sms`.
+- Deferred: `churn-prevention`, because the CLI reported Critical Risk and the specific Snyk findings were not available for review.
+
+Reassess the deferred skill against a fresh audit before installing it. Re-scan all skills when upstream content changes.

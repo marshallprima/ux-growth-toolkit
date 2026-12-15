@@ -57,6 +57,8 @@ When evidence is available:
 | Define measurement and experiments | `analytics`, `ab-testing` |
 | Create in-product UX content | user's existing UX Writing skills; optionally `ux-writing` |
 
+Use the repository's original `.agents/skills/churn-prevention/` implementation for retention work. Do not install or substitute the deferred upstream `churn-prevention` package.
+
 ## Standard deliverable structure
 
 Adapt to the request; do not force every section into a small task.

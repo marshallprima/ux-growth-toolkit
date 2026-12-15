@@ -34,6 +34,7 @@ Never invent metrics, user quotes, research findings, or behavior. When data is 
 - `skills/ux-growth-toolkit/`: main orchestrator for complex tasks.
 - `skills/release-note/`: dedicated release-note and changelog writing.
 - `skills/ux-writing/`: optional bridge to your existing UX Writing methods; it should not replace or duplicate them.
+- `.agents/skills/churn-prevention/`: original toolkit implementation for cancellation journeys, proactive retention, payment recovery, and churn measurement.
 - `indonesia/`: shared Indonesia-first localization guidance.
 - `contexts/`: reusable product, audience, brand voice, and measurement context.
 - `references/`: shared working references and evidence labels.
@@ -47,11 +48,11 @@ The toolkit is designed to work with these 23 upstream skills from [coreyhaines3
 
 `product-marketing`, `customer-research`, `competitor-profiling`, `competitors`, `marketing-psychology`, `copywriting`, `copy-editing`, `emails`, `sms`, `image`, `cro`, `onboarding`, `popups`, `offers`, `paywalls`, `signup`, `churn-prevention`, `referrals`, `marketing-loops`, `ab-testing`, `analytics`, `launch`, and `pricing`.
 
-The 22 currently approved upstream skill folders are vendored under `.agents/skills/`, including their reference and evaluation files. `churn-prevention` remains selected but is deferred pending review of its Critical Snyk warning. The upstream source is pinned in `skills-lock.json`.
+The 22 approved upstream skill folders are vendored under `.agents/skills/`, including their reference and evaluation files. The upstream `churn-prevention` folder is intentionally not imported because the installer reported a Critical Snyk warning whose detailed findings could not be retrieved. Instead, this repository contains an independently authored `churn-prevention` implementation with its own references. It uses selected retention concepts from the reviewed material while omitting unsupported benchmarks, fixed retry schedules, and unverified legal/provider claims. The upstream source for installed skills is pinned in `skills-lock.json`.
 
 ## Install upstream skills
 
-The helper script installs only the 22 currently approved upstream skills (it excludes deferred `churn-prevention`) and requires Node.js/npm:
+The helper script installs only the 22 approved upstream skills (it excludes upstream `churn-prevention`) and requires Node.js/npm. The custom replacement remains in `.agents/skills/churn-prevention/`:
 
 ```bash
 bash scripts/install-upstream.sh
@@ -65,4 +66,4 @@ GitHub is the source of truth for this toolkit. Each AI app or agent still needs
 
 ## Provenance and licensing
 
-Custom toolkit materials are maintained in this repository. Upstream Marketing Skills remain the work of their original authors and are installed from their source repository. The upstream repository is MIT-licensed. See `THIRD_PARTY_NOTICES.md` for the included copyright and license notice. See `references/upstream-skill-security-review.md` for the installation audit summary and deferred skill.
+Custom toolkit materials are maintained in this repository. Upstream Marketing Skills remain the work of their original authors and are installed from their source repository. The upstream repository is MIT-licensed. See `THIRD_PARTY_NOTICES.md` for the included copyright and license notice. See `references/upstream-skill-security-review.md` for the installation audit summary and the decision to use an original churn-prevention implementation.

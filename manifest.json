@@ -30,12 +30,13 @@
   "custom_skills": [
     "ux-growth-toolkit",
     "release-note",
-    "ux-writing"
+    "ux-writing",
+    "churn-prevention"
   ],
   "localization": [
     "indonesia"
   ],
-  "status": "22 of 23 selected upstream skills are vendored under .agents/skills/; churn-prevention is deferred pending review of its Critical Snyk warning.",
+  "status": "22 of 23 upstream skills are installed. The upstream churn-prevention skill remains deferred due to its Critical Snyk warning; an independently authored custom replacement is available under .agents/skills/churn-prevention/.",
   "installed_upstream_skills": [
     "product-marketing",
     "customer-research",
@@ -63,5 +64,8 @@
   "deferred_upstream_skills": [
     "churn-prevention"
   ],
-  "upstream_source_commit": "913b9028f33948979784d5fe012f604d42eb9b7c"
+  "upstream_source_commit": "913b9028f33948979784d5fe012f604d42eb9b7c",
+  "custom_replacements": {
+    "churn-prevention": ".agents/skills/churn-prevention/SKILL.md"
+  }
 }

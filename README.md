@@ -47,11 +47,11 @@ The toolkit is designed to work with these 23 upstream skills from [coreyhaines3
 
 `product-marketing`, `customer-research`, `competitor-profiling`, `competitors`, `marketing-psychology`, `copywriting`, `copy-editing`, `emails`, `sms`, `image`, `cro`, `onboarding`, `popups`, `offers`, `paywalls`, `signup`, `churn-prevention`, `referrals`, `marketing-loops`, `ab-testing`, `analytics`, `launch`, and `pricing`.
 
-These upstream skill files are installed separately by the helper script; they are not vendored in this repository.
+The 22 currently approved upstream skill folders are vendored under `.agents/skills/`, including their reference and evaluation files. `churn-prevention` remains selected but is deferred pending review of its Critical Snyk warning. The upstream source is pinned in `skills-lock.json`.
 
 ## Install upstream skills
 
-The helper script uses the Skills CLI and requires Node.js/npm:
+The helper script installs only the 22 currently approved upstream skills (it excludes deferred `churn-prevention`) and requires Node.js/npm:
 
 ```bash
 bash scripts/install-upstream.sh
@@ -65,4 +65,4 @@ GitHub is the source of truth for this toolkit. Each AI app or agent still needs
 
 ## Provenance and licensing
 
-Custom toolkit materials are maintained in this repository. Upstream Marketing Skills remain the work of their original authors and are installed from their source repository. Review the upstream repository's license and notices before redistributing upstream files.
+Custom toolkit materials are maintained in this repository. Upstream Marketing Skills remain the work of their original authors and are installed from their source repository. The upstream repository is MIT-licensed. See `THIRD_PARTY_NOTICES.md` for the included copyright and license notice. See `references/upstream-skill-security-review.md` for the installation audit summary and deferred skill.

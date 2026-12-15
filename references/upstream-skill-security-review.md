@@ -37,3 +37,25 @@ This was a bounded manual review, not a formal security audit and not a guarante
 - Deferred: `churn-prevention`, because the CLI reported Critical Risk and the specific Snyk findings were not available for review.
 
 Reassess the deferred skill against a fresh audit before installing it. Re-scan all skills when upstream content changes.
+
+
+## Churn-prevention decision
+
+The upstream `churn-prevention` skill and its two reference guides were read directly:
+
+- `skills/churn-prevention/SKILL.md`
+- `skills/churn-prevention/references/cancel-flow-patterns.md`
+- `skills/churn-prevention/references/dunning-playbook.md`
+
+The CLI's Critical Risk (4 issues) result remains unresolved because the detailed Snyk findings were not available for inspection. The upstream files were therefore not copied into this repository.
+
+Instead, an independently authored custom implementation was created at `.agents/skills/churn-prevention/`. It retains the useful subject areas—voluntary and involuntary churn, optional cancellation-reason capture, reason-matched save alternatives, proactive risk signals, payment-recovery communication, post-cancellation expectations, and measurement—while excluding fixed discount/retry schedules, generic performance benchmarks, and unverified legal/provider claims.
+
+The custom implementation adds safeguards for this toolkit:
+- Cancellation must remain easy to complete; offers are optional.
+- Discounts, pauses, refunds, downgrades, billing changes, payment retries, customer messaging, and access changes require verified policy and explicit human approval.
+- Churn signals and health scores must be validated against product evidence.
+- Indonesia-specific legal and payment claims require current, jurisdiction-specific verification.
+- No executables or scripts are included in the custom churn-prevention folder.
+
+This is a separately authored alternative, not a claim that the upstream Snyk finding has been fixed or cleared.

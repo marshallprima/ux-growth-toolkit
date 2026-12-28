@@ -50,15 +50,21 @@ The toolkit is designed to work with these 23 upstream skills from [coreyhaines3
 
 The 22 approved upstream skill folders are vendored under `.agents/skills/`, including their reference and evaluation files. The upstream `churn-prevention` folder is intentionally not imported because the installer reported a Critical Snyk warning whose detailed findings could not be retrieved. Instead, this repository contains an independently authored `churn-prevention` implementation with its own references. It uses selected retention concepts from the reviewed material while omitting unsupported benchmarks, fixed retry schedules, and unverified legal/provider claims. The upstream source for installed skills is pinned in `skills-lock.json`.
 
-## Install upstream skills
+## Restore upstream skills
 
-The helper script installs only the 22 approved upstream skills (it excludes upstream `churn-prevention`) and requires Node.js/npm. The custom replacement remains in `.agents/skills/churn-prevention/`:
+The 22 approved upstream skills are recorded in `skills-lock.json`, including their exact upstream commits and content hashes. After cloning or pulling the repository, restore the locked skills with:
 
 ```bash
 bash scripts/install-upstream.sh
 ```
 
-On Windows, run the equivalent `npx skills add` command in PowerShell, or use Git Bash to run the script.
+On Windows PowerShell, run:
+
+```powershell
+npx.cmd skills install --frozen-lockfile
+```
+
+The frozen restore verifies the lockfile and does not move the upstream skill versions. The original upstream `churn-prevention` skill is intentionally excluded; the separately authored replacement remains tracked at `.agents/skills/churn-prevention/`.
 
 ## Compatibility
 
@@ -67,3 +73,9 @@ GitHub is the source of truth for this toolkit. Each AI app or agent still needs
 ## Provenance and licensing
 
 Custom toolkit materials are maintained in this repository. Upstream Marketing Skills remain the work of their original authors and are installed from their source repository. The upstream repository is MIT-licensed. See `THIRD_PARTY_NOTICES.md` for the included copyright and license notice. See `references/upstream-skill-security-review.md` for the installation audit summary and the decision to use an original churn-prevention implementation.
+
+
+## Repository hygiene
+
+- `.gitattributes` keeps text files on LF line endings across operating systems.
+- `.gitignore` excludes local environment files, common private-key files, operating-system clutter, and temporary editor files.

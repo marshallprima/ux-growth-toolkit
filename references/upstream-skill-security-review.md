@@ -36,7 +36,7 @@ This was a bounded manual review, not a formal security audit and not a guarante
 - Installed: `ab-testing`, `analytics`, `competitor-profiling`, `cro`, `customer-research`, `launch`, `marketing-loops`, `pricing`, `product-marketing`, `referrals`, `signup`, and `sms`.
 - Deferred: `churn-prevention`, because the CLI reported Critical Risk and the specific Snyk findings were not available for review.
 
-Reassess the deferred skill against a fresh audit before installing it. Re-scan all skills when upstream content changes.
+Do not install the deferred upstream skill by default. Reassess it only if the project owner explicitly wants to revisit that package and the detailed findings can be reviewed. Re-scan upstream skills when their pinned source content changes.
 
 
 ## Churn-prevention decision

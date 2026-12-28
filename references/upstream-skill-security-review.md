@@ -5,7 +5,7 @@ Review date: 2026-12-15
 ## Scope and source
 
 - Upstream repository: https://github.com/coreyhaines31/marketingskills
-- Pinned upstream commit: `913b9028f33948979784d5fe012f604d42eb9b7c` (2026-12-14)
+- Pinned upstream source commits: `64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1` (initial 10-skill batch) and `913b9028f33948979784d5fe012f604d42eb9b7c` (subsequent 12-skill batch). Per-skill commit pins are recorded in `skills-lock.json`.
 - Selected upstream skills: 23
 - Installed in this repository: 22
 - Deferred: `churn-prevention`
@@ -33,8 +33,9 @@ This was a bounded manual review, not a formal security audit and not a guarante
 
 ## Installation decision
 
-- Installed: `ab-testing`, `analytics`, `competitor-profiling`, `cro`, `customer-research`, `launch`, `marketing-loops`, `pricing`, `product-marketing`, `referrals`, `signup`, and `sms`.
-- Deferred: `churn-prevention`, because the CLI reported Critical Risk and the specific Snyk findings were not available for review.
+- Initial Low Risk batch installed: `competitors`, `copy-editing`, `copywriting`, `emails`, `image`, `marketing-psychology`, `offers`, `onboarding`, `paywalls`, and `popups`.
+- Subsequent Medium Risk batch installed after primary-file inspection: `ab-testing`, `analytics`, `competitor-profiling`, `cro`, `customer-research`, `launch`, `marketing-loops`, `pricing`, `product-marketing`, `referrals`, `signup`, and `sms`.
+- Deferred upstream skill: `churn-prevention`, because the CLI reported Critical Risk and the specific Snyk findings were not available. An independently authored replacement is maintained in this repository.
 
 Do not install the deferred upstream skill by default. Reassess it only if the project owner explicitly wants to revisit that package and the detailed findings can be reviewed. Re-scan upstream skills when their pinned source content changes.
 

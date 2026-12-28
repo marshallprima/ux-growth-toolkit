@@ -6,7 +6,10 @@ The upstream skill files under `.agents/skills/` are copied from:
 
 https://github.com/coreyhaines31/marketingskills
 
-Upstream commit: `913b9028f33948979784d5fe012f604d42eb9b7c`.
+The vendored upstream skills are pinned to two source commits, as recorded per skill in `skills-lock.json`:
+
+- `64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1` — the initial 10-skill batch: `competitors`, `copy-editing`, `copywriting`, `emails`, `image`, `marketing-psychology`, `offers`, `onboarding`, `paywalls`, and `popups`.
+- `913b9028f33948979784d5fe012f604d42eb9b7c` — the subsequent 12-skill batch: `ab-testing`, `analytics`, `competitor-profiling`, `cro`, `customer-research`, `launch`, `marketing-loops`, `pricing`, `product-marketing`, `referrals`, `signup`, and `sms`.
 
 The upstream repository is distributed under the MIT License.
 
